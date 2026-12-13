@@ -1,0 +1,91 @@
+{
+  "version": "2.0.0",
+  "inputs": [
+    {
+      "id": "instance",
+      "type": "pickString",
+      "description": "Deploy to which Prism instance?",
+      "options": [
+        "test",
+        "main"
+      ],
+      "default": "test"
+    }
+  ],
+  "tasks": [
+    {
+      "label": "Build mod",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-I",
+        "${workspaceFolder}/tools/dev.py",
+        "build"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    },
+    {
+      "label": "Deploy",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-I",
+        "${workspaceFolder}/tools/dev.py",
+        "deploy",
+        "${input:instance}"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    },
+    {
+      "label": "Build + Deploy",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "Build mod",
+        "Deploy"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build + Deploy to Test",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-I",
+        "${workspaceFolder}/tools/dev.py",
+        "deploy",
+        "test"
+      ],
+      "dependsOn": [
+        "Build mod"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Sync KubeJS typings",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-I",
+        "${workspaceFolder}/tools/dev.py",
+        "typings",
+        "${input:instance}"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

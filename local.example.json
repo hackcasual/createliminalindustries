@@ -1,0 +1,7 @@
+{
+  "prism": "/path/to/prism/launcher",
+  "instances": {
+    "test": "Test",
+    "main": "Main"
+  }
+}

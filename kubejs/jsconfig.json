@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "lib": ["ES5", "ES2015"],
+    "target": "ES2015",
+    "module": "none",
+    "checkJs": false,
+    "noEmit": true
+  },
+  "include": ["probe/**/*.d.ts", "server_scripts/**/*.js", "client_scripts/**/*.js", "startup_scripts/**/*.js"]
+}

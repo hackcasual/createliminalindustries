@@ -1,0 +1,31 @@
+{
+  "java.import.gradle.enabled": true,
+  "js/ts.implicitProjectConfig.checkJs": false,
+  "VsCodeTaskButtons.showCounter": false,
+  "VsCodeTaskButtons.tasks": [
+    {
+      "label": "$(tools) Build",
+      "task": "Build mod",
+      "tooltip": "Compile the mod jar"
+    },
+    {
+      "label": "$(rocket) Build + Deploy",
+      "task": "Build + Deploy to Test",
+      "tooltip": "Build, then copy kubejs/ and the jar to Test"
+    },
+    {
+      "label": "$(cloud-upload) Deploy...",
+      "task": "Deploy",
+      "tooltip": "Copy kubejs/ and the last built jar to an instance you pick"
+    },
+    {
+      "label": "$(sync) Typings",
+      "task": "Sync KubeJS typings",
+      "tooltip": "Copy ProbeJS typings from an instance (run /probejs dump in game first)"
+    }
+  ],
+  "java.import.gradle.wrapper.enabled": true,
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "files.eol": "\n"
+}

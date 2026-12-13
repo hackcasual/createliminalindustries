@@ -1,0 +1,5 @@
+build/
+kubejs/probe/
+__pycache__/
+*.pyc
+/local.json

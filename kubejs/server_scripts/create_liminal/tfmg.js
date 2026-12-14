@@ -140,19 +140,19 @@ ServerEvents.recipes((event) => {
     coking(
         'charcoal_to_coke',
         { tag: 'forge:charcoal' },
-        'immersiveengineering:coal_coke',
+        'tfmg:coal_coke',
         250,
     );
     coking(
         'charcoal_block_to_coke_block',
         { tag: 'forge:storage_blocks/charcoal' },
-        'immersiveengineering:coke',
+        'tfmg:coal_coke_block',
         2250,
     );
     coking(
         'coal_block_to_coke_block',
         { tag: 'forge:storage_blocks/coal' },
-        'immersiveengineering:coke',
+        'tfmg:coal_coke_block',
         2250,
     );
     coking(
@@ -173,7 +173,7 @@ ServerEvents.recipes((event) => {
         ingredients: [
             { item: 'create:crushed_raw_iron' },
             { tag: 'tfmg:flux' },
-            { item: 'immersiveengineering:dust_coke' },
+            { tag: 'forge:dusts/coal_coke' },
         ],
         machines: [
             'tfmg:graphite_electrode',
@@ -183,7 +183,7 @@ ServerEvents.recipes((event) => {
         minSize: 9,
         processingTime: 20,
         results: [
-            { item: 'immersiveengineering:dust_coke', chance: 0.9 },
+            { item: 'tfmg:coal_coke_dust', chance: 0.9 },
             { fluid: 'tconstruct:molten_steel', amount: 90 },
             { fluid: 'tfmg:molten_slag', amount: 288 },
         ],
@@ -288,4 +288,9 @@ ServerEvents.recipes((event) => {
             { amount: 5, fluid: 'tfmg:gasoline' },
         ],
     });
+});
+
+// Add the coke to the coke tag
+ServerEvents.tags('item', (event) => {
+    event.add('forge:coal_coke', 'tfmg:coal_coke');
 });

@@ -20,6 +20,13 @@ As this is early work, you should have experience setting up modpacks at least s
 2. Install the mods listed below
 3. Copy the release jar from this git page to `minecraft/mods`
 4. Copy the contents of kubejs into `kubejs/`
+5. Update `config/almostunified/unify.json` to include
+
+```
+"priorityOverrides": {
+  "forge:dusts/coal_coke": "tfmg"
+},
+```
 
 ### New Mods
 

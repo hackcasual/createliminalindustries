@@ -6,7 +6,8 @@
 
 Mod id and version come from mod/gradle.properties. Deploy only touches what it put there itself: files it copied
 last time are listed in <instance>/minecraft/local/create_liminal/deployed.json, and anything listed there that is no
-longer in this project is removed. Other files in the instance are never touched.
+longer in this project is removed. The one exception is config/almostunified/unify.json, where deploy sets the entries
+in UNIFY_OVERRIDES and leaves the rest as it is. Other files in the instance are never touched.
 
 Authored primarily by Claude Opus
 """
@@ -26,6 +27,10 @@ PROPS = dict(l.split('=', 1) for l in open(os.path.join(MOD, 'gradle.properties'
 MODID, VERSION = PROPS['mod_id'].strip(), PROPS['mod_version'].strip()
 JAR = os.path.join(MOD, 'build', 'libs', '%s-%s.jar' % (MODID, VERSION))
 KUBEJS_DIRS = ['server_scripts', 'client_scripts', 'startup_scripts', 'assets', 'data']
+# Almost Unified priorityOverrides: tag -> mod whose item wins for that tag
+UNIFY_OVERRIDES = {
+    'forge:dusts/coal_coke': 'tfmg',  # TFMG's blast furnace only takes its own coke dust as fuel
+}
 
 
 def instance_dir(key):
@@ -66,6 +71,25 @@ def game_running(inst):
     return ('instances/%s/' % os.path.basename(os.path.dirname(inst))).lower() in out
 
 
+def set_unify_overrides(inst):
+    path = os.path.join(inst, 'config', 'almostunified', 'unify.json')
+    if not os.path.exists(path):
+        print('no config/almostunified/unify.json: skipped the Almost Unified overrides (launch the instance once, then deploy again)')
+        return
+    with open(path, encoding='utf-8') as f:
+        cfg = json.load(f)
+    overrides = cfg.setdefault('priorityOverrides', {})
+    changed = {tag: mod for tag, mod in UNIFY_OVERRIDES.items() if overrides.get(tag) != mod}
+    if not changed:
+        return
+    overrides.update(changed)
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(cfg, f, indent=2, ensure_ascii=False)
+    os.replace(tmp, path)
+    print('set in unify.json: ' + ', '.join('%s -> %s' % c for c in changed.items()))
+
+
 def deploy(key):
     inst = instance_dir(key)
     state_path = os.path.join(inst, 'local', 'create_liminal', 'deployed.json')
@@ -101,6 +125,7 @@ def deploy(key):
     os.makedirs(os.path.dirname(state_path), exist_ok=True)
     json.dump(sorted(set(files) | keep_jars), open(state_path, 'w'), indent=1)
     print('deployed %d files to %s, removed %d' % (len(files), CFG['instances'].get(key, key), len(removed)))
+    set_unify_overrides(inst)
     if running:
         print('run /reload in game for server scripts (client/startup scripts need a restart)')
 

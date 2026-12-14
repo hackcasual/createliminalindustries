@@ -31,12 +31,3 @@ ServerEvents.recipes((event) => {
         .milling('tfmg:limesand', 'kubejs:porcelain_shard')
         .id('kubejs:create_rework/limesand_from_porcelain');
 });
-
-ServerEvents.afterRecipes((event) => {
-    let removed = event.remove({
-        type: 'farmersdelight:cutting',
-        input: 'kubejs:concrete_piece',
-        output: 'minecraft:flint',
-        not: { mod: 'create_liminal' },
-    });
-});

@@ -289,12 +289,3 @@ ServerEvents.recipes((event) => {
         ],
     });
 });
-
-ServerEvents.afterRecipes((event) => {
-    // Remove the saltpeter recipe so that TFMG's limesand one works
-    event.remove({
-        type: 'create:crushing',
-        input: 'create:limestone',
-        output: 'immersiveengineering:dust_saltpeter',
-    });
-});

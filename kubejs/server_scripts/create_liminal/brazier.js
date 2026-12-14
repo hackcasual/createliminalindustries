@@ -14,17 +14,3 @@ ServerEvents.recipes((event) => {
         })
         .id('create_liminal:summon_blaze');
 });
-
-ServerEvents.afterRecipes((event) => {
-    let old = [];
-    event.forEachRecipe({ type: 'eidolon:ritual_brazier_summoning' }, (r) => {
-        let id = r.getOrCreateId().toString();
-        let json = r.asRecipe().toString();
-        if (
-            id != 'create_liminal:summon_blaze' &&
-            json.indexOf('"entity":"minecraft:blaze"') >= 0
-        )
-            old.push(id);
-    });
-    old.forEach((id) => event.remove({ id: id }));
-});

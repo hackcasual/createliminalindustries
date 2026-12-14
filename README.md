@@ -30,3 +30,4 @@ As this is early work, you should have experience setting up modpacks at least s
 - [Create: Extra Gauges](https://modrinth.com/mod/extra-gauges) – [2.0.7](https://modrinth.com/mod/extra-gauges/version/ZbA0Ejq9)
 - [Create: Bitterballen](https://modrinth.com/mod/create-bitterballen) – [1.0.4](https://modrinth.com/mod/create-bitterballen/version/1Pjo9Fow)
 - [Better Fishtanks](https://modrinth.com/mod/better-fishtanks) – [1.4.2](https://modrinth.com/mod/better-fishtanks/version/8zFaSmu5)
+- [Create: Enchantment Industry](https://modrinth.com/mod/create-enchantment-industry) - [2.5.4b](https://modrinth.com/mod/create-enchantment-industry/version/fs3kihCQ). You'll need to uninstall the one in Rescripted

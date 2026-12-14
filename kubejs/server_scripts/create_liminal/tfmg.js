@@ -56,6 +56,16 @@ ServerEvents.recipes((event) => {
         )
         .id('kubejs:create_liminal/fireproof_bricks');
 
+    // Make the industrial mixer (needed for early game sculk scrubbing via centrifuge cheaper)
+    event.remove({ id: 'tfmg:crafting/kinetics/industrial_mixer' });
+    event
+        .shaped('tfmg:industrial_mixer', ['S', 'H', 'C'], {
+            S: 'create:shaft',
+            H: 'tfmg:heavy_machinery_casing',
+            C: 'tfmg:large_steel_cogwheel',
+        })
+        .id('kubejs:create_rework/industrial_mixer');
+
     // Phenolic resin. Doesn't require the catalyst. Could add it as a physical ingredient and also return it
     event
         .custom({
@@ -84,6 +94,26 @@ ServerEvents.recipes((event) => {
         processingTime: 400,
         results: [{ item: 'tfmg:bauxite_powder' }],
     });
+
+    // Sculk scrubbing via centrifuge
+    event
+        .custom({
+            type: 'tfmg:vat_machine_recipe',
+            allowedVatTypes: [
+                'tfmg:cast_iron_vat',
+                'tfmg:steel_vat',
+                'tfmg:firebrick_lined_vat',
+            ],
+            ingredients: [{ item: 'kubejs:sculked_sculk_scrubber' }],
+            machines: ['tfmg:centrifuge'],
+            minSize: 1,
+            processingTime: 3600, // 3 min, same as the old IE Blast Furnace recipe
+            results: [
+                { item: 'kubejs:sculk_scrubber' },
+                { item: 'minecraft:echo_shard' },
+            ],
+        })
+        .id('kubejs:create_rework/vat/sculk_scrubber');
 
     // Keep the output fluids, creosote and CO2 minimal. Even a 2x2 coking oven produces
     // more than enough

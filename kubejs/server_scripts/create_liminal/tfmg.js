@@ -88,7 +88,7 @@ ServerEvents.recipes((event) => {
         })
         .id('kubejs:create_liminal/vat/phenolic_resin');
 
-    event.custom({
+    swap('create:crushing/raw_aluminum', {
         type: 'create:crushing',
         ingredients: [{ tag: 'forge:raw_materials/aluminum' }],
         processingTime: 400,
@@ -113,7 +113,7 @@ ServerEvents.recipes((event) => {
                 { item: 'minecraft:echo_shard' },
             ],
         })
-        .id('kubejs:create_rework/vat/sculk_scrubber');
+        .id('kubejs:create_liminal/vat/sculk_scrubber');
 
     // Keep the output fluids, creosote and CO2 minimal. Even a 2x2 coking oven produces
     // more than enough
@@ -288,9 +288,52 @@ ServerEvents.recipes((event) => {
             { amount: 5, fluid: 'tfmg:gasoline' },
         ],
     });
+
+    swap('tfmg:vat_machine_recipe/sulfuric_acid', {
+        type: 'tfmg:vat_machine_recipe',
+        allowedVatTypes: [
+            'tfmg:cast_iron_vat',
+            'tfmg:steel_vat',
+            'tfmg:firebrick_lined_vat',
+        ],
+        ingredients: [
+            { tag: 'forge:dusts/sulfur' },
+            { tag: 'forge:dusts/sulfur' },
+            { tag: 'forge:dusts/sulfur' },
+            { tag: 'forge:dusts/saltpeter' },
+            { amount: 1000, fluid: 'minecraft:water' },
+        ],
+        processingTime: 10,
+        results: [{ amount: 1000, fluid: 'tfmg:sulfuric_acid' }],
+    });
+
+    event
+        .custom({
+            type: 'tfmg:vat_machine_recipe',
+            allowedVatTypes: ['tfmg:firebrick_lined_vat'],
+            ingredients: [
+                { tag: 'forge:ingots/lead' },
+                { item: 'actuallyadditions:empowered_enori_crystal' },
+                { tag: 'forge:nuggets/terrasteel' },
+                { item: 'enderio:confusing_powder' },
+            ],
+            machines: [
+                'tfmg:graphite_electrode',
+                'tfmg:graphite_electrode',
+                'tfmg:graphite_electrode',
+            ],
+            minSize: 9,
+            processingTime: 20,
+            results: [
+                { item: 'kubejs:reality_alloy', count: 3 },
+                { fluid: 'tfmg:molten_slag', amount: 288 },
+            ],
+        })
+        .id('kubejs:create_liminal/vat/reality_alloy');
 });
 
 // Add the coke to the coke tag
 ServerEvents.tags('item', (event) => {
     event.add('forge:coal_coke', 'tfmg:coal_coke');
+    event.add('forge:dusts/saltpeter', 'tfmg:nitrate_dust');
 });

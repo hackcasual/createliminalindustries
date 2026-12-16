@@ -8,6 +8,11 @@ ServerEvents.recipes((event) => {
             .id('kubejs:create_liminal/' + oldId.replace(':', '/'));
     };
 
+    event.shapeless(
+        Item.of('powergrid:insulated_copper_wire'), // arg 1: output
+        ['#forge:wires/copper', 'thermal:cured_rubber'],
+    );
+
     event
         .custom({
             type: 'powergrid:magnetization',

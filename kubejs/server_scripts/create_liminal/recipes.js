@@ -29,4 +29,45 @@ ServerEvents.recipes((event) => {
             '2x thermal:lead_ingot',
         ])
         .heatLevel('LOWHEATED2');
+
+    event
+        .custom({
+            type: 'create_dragons_plus:freezing',
+            ingredients: [{ item: 'minecraft:water_bucket' }],
+
+            results: [
+                {
+                    item: 'minecraft:snowball',
+                },
+                {
+                    item: 'minecraft:bucket',
+                },
+            ],
+        })
+        .id('kubejs:create_liminal/freezing/snowball');
+
+    event
+        .custom({
+            type: 'create_dragons_plus:coloring',
+            ingredients: [{ item: 'tfmg:plastic_sheet' }],
+            color: 'minecraft:green',
+            results: [
+                {
+                    item: 'tfmg:empty_circuit_board',
+                },
+            ],
+        })
+        .id('kubejs:create_liminal/coloring/empty_circuit_board');
+    event
+        .custom({
+            type: 'create_dragons_plus:coloring',
+            ingredients: [{ item: 'supplementaries:ash' }],
+            color: 'minecraft:yellow',
+            results: [
+                {
+                    item: 'kubejs:carpet_dust',
+                },
+            ],
+        })
+        .id('kubejs:create_liminal/beigeing/ash');
 });

@@ -30,6 +30,7 @@ KUBEJS_DIRS = ['server_scripts', 'client_scripts', 'startup_scripts', 'assets', 
 # Almost Unified priorityOverrides: tag -> mod whose item wins for that tag
 UNIFY_OVERRIDES = {
     'forge:dusts/coal_coke': 'tfmg',  # TFMG's blast furnace only takes its own coke dust as fuel
+    'forge:wires/copper': 'powergrid', # Powergrid wires actually have right click use
 }
 
 

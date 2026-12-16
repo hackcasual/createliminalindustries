@@ -29,5 +29,14 @@ ServerEvents.recipes((event) => {
     // Early game access to limesand
     event.recipes.create
         .milling('tfmg:limesand', 'kubejs:porcelain_shard')
-        .id('kubejs:create_rework/limesand_from_porcelain');
+        .id('kubejs:create_liminal/limesand_from_porcelain');
+
+    // With lime grinding to limesand now, give another route for nitrate
+    event
+        .custom({
+            type: 'create:crushing',
+            ingredients: [{ tag: 'forge:sandstone/colorless' }],
+            results: [{ item: 'tfmg:nitrate_dust', chance: 0.2 }],
+        })
+        .id('kubejs:create_liminal/nitrate_dust_grinding');
 });

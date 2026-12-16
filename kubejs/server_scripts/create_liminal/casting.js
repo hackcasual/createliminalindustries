@@ -70,7 +70,7 @@ ServerEvents.recipes((event) => {
         'silicon_ingot',
         'ingot',
         'tfmg:liquid_silicon',
-        90,
+        40,
         'tfmg:silicon_ingot',
         60,
     );

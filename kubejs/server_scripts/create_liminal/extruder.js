@@ -134,4 +134,20 @@ ServerEvents.recipes((event) => {
             .id(`kubejs:create_liminal/extruding/bo${boid}`);
         boid++;
     }
+
+    event
+        .custom({
+            type: 'create_mechanical_extruder:extruding',
+            ingredients: [
+                { fluid: 'create_bic_bit:frying_oil', amount: 1000 },
+                { item: 'refurbished_furniture:light_stove' },
+            ],
+            catalyst: { item: 'kubejs:drain' },
+            result: {
+                item: 'refurbished_furniture:light_toaster',
+                chance: 0.15,
+            },
+            requiredBonks: 3,
+        })
+        .id('kubejs:create_liminal/extruding/light_toaster');
 });

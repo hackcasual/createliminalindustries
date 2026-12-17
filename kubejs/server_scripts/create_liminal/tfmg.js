@@ -192,6 +192,17 @@ ServerEvents.recipes((event) => {
     // Just remove C&A's recipe, the base one takes the right tags
     event.remove({ id: 'createaddition:filling/treated_wood_planks' });
 
+    event
+        .custom({
+            type: 'create:item_application',
+            ingredients: [
+                { item: 'immersiveengineering:treated_wood_horizontal' },
+                { tag: 'forge:ingots/steel' },
+            ],
+            results: [{ item: 'tfmg:steel_casing' }],
+        })
+        .id('kubejs:create_liminal/ieplanks/steelcase');
+
     // Switch to tags for the plates in the steel mechanism
     swap('tfmg:sequenced_assembly/steel_mechanism', {
         type: 'create:sequenced_assembly',

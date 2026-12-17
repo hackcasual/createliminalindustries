@@ -52,4 +52,3 @@ As this is early work, you should have experience setting up modpacks at least s
 - [Create: Cyber Goggles](https://modrinth.com/mod/create-cyber-goggles) – [8.1.0](https://modrinth.com/mod/create-cyber-goggles/version/uZlQMGWi) (client only)
 - [Create: Mechanical Botany](https://modrinth.com/mod/create-mechanical-botany) – [1.0.5](https://modrinth.com/mod/create-mechanical-botany/version/SuwwCTzv)
 - [Create: Metallurgy](https://modrinth.com/mod/create-metallurgy) – [1.0.1](https://modrinth.com/mod/create-metallurgy/version/VYcLBgY3)
-- [Grappling Hook Mod](https://modrinth.com/mod/grappling-hook-mod) – [1.20.1-v13](https://modrinth.com/mod/grappling-hook-mod/version/RGcgyxBt)

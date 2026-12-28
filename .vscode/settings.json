@@ -9,19 +9,14 @@
       "tooltip": "Compile the mod jar"
     },
     {
-      "label": "$(rocket) Build + Deploy",
-      "task": "Build + Deploy to Test",
-      "tooltip": "Build, then copy kubejs/ and the jar to Test"
-    },
-    {
-      "label": "$(cloud-upload) Deploy...",
-      "task": "Deploy",
-      "tooltip": "Copy kubejs/ and the last built jar to an instance you pick"
+      "label": "$(rocket) Deploy",
+      "task": "Deploy to li1211",
+      "tooltip": "Copy kubejs/contentpacks and kubejs/assets to li1211 (no mod jar yet)"
     },
     {
       "label": "$(sync) Typings",
       "task": "Sync KubeJS typings",
-      "tooltip": "Copy ProbeJS typings from an instance (run /probejs dump in game first)"
+      "tooltip": "Copy ProbeJS typings from li1211 (run /probejs dump in game first)"
     }
   ],
   "java.import.gradle.wrapper.enabled": true,

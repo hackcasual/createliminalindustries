@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "allowJs": true,
+    "checkJs": false,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "target": "ES2022",
+    "lib": [
+      "ES2022"
+    ],
+    "module": "commonjs",
+    "paths": {
+      "@package": [
+        "./probe/@package"
+      ],
+      "@package/*": [
+        "./probe/@package/*"
+      ],
+      "@side-only/server": [
+        "./probe/@side-only/server"
+      ],
+      "@side-only/server/*": [
+        "./probe/@side-only/server/*"
+      ],
+      "@special": [
+        "./probe/@special"
+      ],
+      "@special/*": [
+        "./probe/@special/*"
+      ]
+    }
+  },
+  "typeAcquisition": {
+    "enable": false
+  },
+  "include": [
+    "./contentpacks/*/server_scripts/**/*.js",
+    "./probe/@package/**/*.d.ts",
+    "./probe/@side-only/server/**/*.d.ts",
+    "./probe/@special/**/*.d.ts"
+  ]
+}

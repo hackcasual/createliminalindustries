@@ -45,3 +45,7 @@ The curious dust recipe now uses the magnetizer from C:PG, and snow balls can be
 Multi-servo press recipes will be available as basin press recipes. Just make sure you use the output spout of the basin, and not a direct chute/hopper/funnel
 
 There should be enough modifications to allow you to build a reality frame
+
+### Chapter 5
+
+Chapter 5 is being completely re-worked, though expect some stuff to return like frog lights

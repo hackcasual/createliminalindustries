@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "tag": "c:wires/copper" },
+    { "item": "rubberworks:rubber" }
+  ],
+  "result": {
+    "id": "powergrid:insulated_copper_wire",
+    "count": 1
+  }
+}

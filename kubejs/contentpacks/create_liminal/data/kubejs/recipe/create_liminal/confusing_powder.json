@@ -1,0 +1,5 @@
+{
+  "type": "powergrid:magnetization",
+  "ingredients": [{ "item": "kubejs:carpet_dust" }],
+  "results": [{ "id": "enderio:confusing_powder", "chance": 0.1 }]
+}

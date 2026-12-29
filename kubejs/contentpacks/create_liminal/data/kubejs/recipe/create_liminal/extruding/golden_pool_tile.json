@@ -1,0 +1,9 @@
+{
+  "type": "create_mechanical_extruder:extruding",
+  "blockIngredients": {
+    "first": { "blocks": "minecraft:lava" },
+    "second": { "blocks": "botania:alchemy_catalyst" }
+  },
+  "catalyst": { "blocks": "#kubejs:golden_pool_tiles" },
+  "result": { "id": "kubejs:pool_tile_golden" }
+}

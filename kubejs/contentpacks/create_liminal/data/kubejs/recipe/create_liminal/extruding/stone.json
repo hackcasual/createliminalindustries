@@ -1,0 +1,9 @@
+{
+  "type": "create_mechanical_extruder:extruding",
+  "blockIngredients": {
+    "first": { "blocks": "minecraft:lava" },
+    "second": { "blocks": "minecraft:water" }
+  },
+  "catalyst": { "blocks": "minecraft:magma_block" },
+  "result": { "id": "minecraft:stone" }
+}

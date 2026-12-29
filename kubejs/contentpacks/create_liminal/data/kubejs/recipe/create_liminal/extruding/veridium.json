@@ -1,0 +1,9 @@
+{
+  "type": "create_mechanical_extruder:extruding",
+  "blockIngredients": {
+    "first": { "blocks": "minecraft:lava" },
+    "second": { "blocks": "botania:alchemy_catalyst" }
+  },
+  "catalyst": { "blocks": "minecraft:sculk" },
+  "result": { "id": "create:veridium" }
+}

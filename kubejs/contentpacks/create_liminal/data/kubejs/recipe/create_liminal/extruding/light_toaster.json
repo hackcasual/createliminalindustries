@@ -1,0 +1,13 @@
+{
+  "type": "create_mechanical_extruder:extruding",
+  "blockIngredients": {
+    "first": { "blocks": "create_bic_bit:frying_oil" },
+    "second": { "blocks": "refurbished_furniture:light_stove" }
+  },
+  "catalyst": { "blocks": "kubejs:drain" },
+  "requiredBonks": 3,
+  "result": {
+    "id": "refurbished_furniture:light_toaster",
+    "chance": 0.15
+  }
+}

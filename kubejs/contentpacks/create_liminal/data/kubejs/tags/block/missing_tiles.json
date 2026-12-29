@@ -1,0 +1,8 @@
+{
+  "values": [
+    "kubejs:missing_tiles_half",
+    "kubejs:missing_tiles_half_perm",
+    "kubejs:missing_tiles_empty",
+    "kubejs:missing_tiles_empty_perm"
+  ]
+}

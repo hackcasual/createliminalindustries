@@ -1,0 +1,8 @@
+{
+  "type": "create_mechanical_extruder:extruding",
+  "blockIngredients": {
+    "first": { "blocks": "minecraft:lava" },
+    "second": { "blocks": "#kubejs:stripped_wallpapers" }
+  },
+  "result": { "id": "createpropulsion:pine_resin" }
+}

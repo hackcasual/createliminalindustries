@@ -1,0 +1,8 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    { "tag": "immersiveengineering:treated_wood" },
+    { "tag": "c:ingots/steel" }
+  ],
+  "results": [{ "id": "tfmg:steel_casing" }]
+}

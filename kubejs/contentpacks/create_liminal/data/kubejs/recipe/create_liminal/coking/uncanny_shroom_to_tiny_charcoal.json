@@ -1,0 +1,10 @@
+{
+  "type": "tfmg:coking",
+  "ingredients": [{ "item": "kubejs:uncanny_shroom" }],
+  "processing_time": 50,
+  "results": [
+    { "id": "actuallyadditions:tiny_charcoal" },
+    { "id": "tfmg:creosote", "amount": 1 },
+    { "id": "tfmg:carbon_dioxide", "amount": 1 }
+  ]
+}

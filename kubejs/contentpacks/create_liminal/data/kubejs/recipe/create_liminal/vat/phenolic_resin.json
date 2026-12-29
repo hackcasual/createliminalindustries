@@ -1,0 +1,12 @@
+{
+  "type": "tfmg:vat",
+  "machines": ["tfmg:mixer"],
+  "ingredients": [
+    { "type": "neoforge:tag", "tag": "c:ethanol", "amount": 250 },
+    { "type": "neoforge:tag", "tag": "c:creosote", "amount": 250 }
+  ],
+  "results": [{ "id": "immersiveengineering:phenolic_resin", "amount": 250 }],
+  "processing_time": 100,
+  "min_size": 4,
+  "heat_level": 2
+}

@@ -1,0 +1,14 @@
+{
+  "type": "tfmg:vat",
+  "machines": ["tfmg:mixer"],
+  "ingredients": [
+    { "tag": "c:dusts/sulfur" },
+    { "tag": "c:dusts/sulfur" },
+    { "tag": "c:dusts/sulfur" },
+    { "tag": "c:dusts/saltpeter" },
+    { "type": "neoforge:single", "fluid": "minecraft:water", "amount": 1000 }
+  ],
+  "results": [{ "id": "tfmg:sulfuric_acid", "amount": 1000 }],
+  "processing_time": 10,
+  "min_size": 1
+}

@@ -1,0 +1,10 @@
+{
+  "type": "tfmg:coking",
+  "ingredients": [{ "tag": "c:storage_blocks/charcoal" }],
+  "processing_time": 2250,
+  "results": [
+    { "id": "tfmg:coal_coke_block" },
+    { "id": "tfmg:creosote", "amount": 1 },
+    { "id": "tfmg:carbon_dioxide", "amount": 1 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "tfmg:vat",
+  "machines": ["tfmg:centrifuge"],
+  "ingredients": [{ "item": "kubejs:sculked_sculk_scrubber" }],
+  "results": [
+    { "id": "kubejs:sculk_scrubber" },
+    { "id": "minecraft:echo_shard" }
+  ],
+  "processing_time": 3600,
+  "min_size": 1
+}

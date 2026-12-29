@@ -1,0 +1,10 @@
+{
+  "type": "tfmg:coking",
+  "ingredients": [{ "tag": "backrooms:wooden_furniture" }],
+  "processing_time": 250,
+  "results": [
+    { "id": "quark:charcoal_block" },
+    { "id": "tfmg:creosote", "amount": 1 },
+    { "id": "tfmg:carbon_dioxide", "amount": 1 }
+  ]
+}

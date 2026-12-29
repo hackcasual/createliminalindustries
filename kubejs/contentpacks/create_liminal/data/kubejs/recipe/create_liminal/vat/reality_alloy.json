@@ -1,0 +1,21 @@
+{
+  "type": "tfmg:vat",
+  "machines": [
+    "tfmg:graphite_electrode",
+    "tfmg:graphite_electrode",
+    "tfmg:graphite_electrode"
+  ],
+  "allowed_vat_types": ["tfmg:fireproof"],
+  "ingredients": [
+    { "tag": "c:ingots/lead" },
+    { "item": "actuallyadditions:empowered_enori_crystal" },
+    { "tag": "c:nuggets/terrasteel" },
+    { "item": "enderio:confusing_powder" }
+  ],
+  "results": [
+    { "id": "kubejs:reality_alloy", "count": 3 },
+    { "id": "tfmg:molten_slag", "amount": 288 }
+  ],
+  "processing_time": 20,
+  "min_size": 9
+}

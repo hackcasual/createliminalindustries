@@ -1,0 +1,6 @@
+{
+  "type": "create_dragons_plus:coloring",
+  "color": "minecraft:green",
+  "ingredients": [{ "item": "tfmg:plastic_sheet" }],
+  "results": [{ "id": "tfmg:empty_circuit_board" }]
+}

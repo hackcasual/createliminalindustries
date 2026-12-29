@@ -1,0 +1,13 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "fluid": "immersiveengineering:redstone_acid",
+      "amount": 1000
+    },
+    { "tag": "c:dusts/quartz" }
+  ],
+  "results": [{ "id": "create:rose_quartz" }],
+  "processing_time": 600
+}

@@ -1,0 +1,5 @@
+{
+  "type": "create_dragons_plus:freezing",
+  "ingredients": [{ "item": "minecraft:water_bucket" }],
+  "results": [{ "id": "minecraft:snowball" }, { "id": "minecraft:bucket" }]
+}

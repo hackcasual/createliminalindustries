@@ -1,0 +1,14 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "fluid": "immersiveengineering:redstone_acid",
+      "amount": 1000
+    },
+    { "item": "eidolon_repraised:soul_shard" },
+    { "tag": "c:dusts/quartz" }
+  ],
+  "results": [{ "id": "eidolon_repraised:lesser_soul_gem" }],
+  "processing_time": 600
+}

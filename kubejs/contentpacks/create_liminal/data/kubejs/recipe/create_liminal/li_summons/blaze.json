@@ -1,0 +1,12 @@
+{
+  "type": "eidolon_repraised:ritual_brazier_summoning",
+  "reagent": { "item": "minecraft:charcoal" },
+  "pedestal_items": [
+    { "item": "eidolon_repraised:lesser_soul_gem" },
+    { "item": "minecraft:magma_block" },
+    { "item": "immersiveengineering:heavy_engineering" },
+    { "item": "eidolon_repraised:lesser_soul_gem" }
+  ],
+  "focus_items": [],
+  "output": "minecraft:blaze"
+}

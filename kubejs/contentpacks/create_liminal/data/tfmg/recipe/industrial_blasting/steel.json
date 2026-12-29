@@ -1,0 +1,14 @@
+{
+  "type": "tfmg:industrial_blasting",
+  "ingredients": [
+    { "item": "create:crushed_raw_iron" },
+    { "tag": "tfmg:flux" }
+  ],
+  "results": [
+    { "id": "tfmg:molten_steel", "amount": 90 },
+    { "id": "tfmg:molten_slag", "amount": 144 },
+    { "id": "tfmg:furnace_gas", "amount": 200 }
+  ],
+  "processing_time": 75,
+  "hot_air_usage": 20
+}

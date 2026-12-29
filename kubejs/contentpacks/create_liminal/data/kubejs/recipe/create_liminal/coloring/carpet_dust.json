@@ -1,0 +1,6 @@
+{
+  "type": "create_dragons_plus:coloring",
+  "color": "minecraft:yellow",
+  "ingredients": [{ "item": "supplementaries:ash" }],
+  "results": [{ "id": "kubejs:carpet_dust" }]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [{ "item": "kubejs:concrete_piece" }],
+  "tool": { "tag": "minecraft:pickaxes" },
+  "result": [
+    { "item": { "id": "minecraft:flint", "count": 1 }, "chance": 0.2 },
+    { "item": { "id": "create:andesite_alloy", "count": 1 }, "chance": 0.2 }
+  ]
+}

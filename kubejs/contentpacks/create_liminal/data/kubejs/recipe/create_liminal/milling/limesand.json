@@ -1,0 +1,6 @@
+{
+  "type": "create:milling",
+  "ingredients": [{ "item": "kubejs:porcelain_shard" }],
+  "results": [{ "id": "tfmg:limesand" }],
+  "processing_time": 100
+}

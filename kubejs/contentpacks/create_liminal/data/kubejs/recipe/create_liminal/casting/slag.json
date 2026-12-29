@@ -1,0 +1,6 @@
+{
+  "type": "tconstruct:casting_table",
+  "fluid": { "fluid": "tfmg:molten_slag", "amount": 250 },
+  "result": "immersiveengineering:slag",
+  "cooling_time": 60
+}

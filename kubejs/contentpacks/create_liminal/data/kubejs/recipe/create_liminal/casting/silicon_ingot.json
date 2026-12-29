@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": { "tag": "tconstruct:casts/multi_use/ingot" },
+  "fluid": { "fluid": "tfmg:liquid_silicon", "amount": 40 },
+  "result": "tfmg:silicon_ingot",
+  "cooling_time": 60
+}

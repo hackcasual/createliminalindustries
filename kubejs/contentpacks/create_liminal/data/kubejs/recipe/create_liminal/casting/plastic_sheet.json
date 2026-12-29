@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": { "tag": "tconstruct:casts/multi_use/ingot" },
+  "fluid": { "fluid": "tfmg:molten_plastic", "amount": 90 },
+  "result": "tfmg:plastic_sheet",
+  "cooling_time": 60
+}

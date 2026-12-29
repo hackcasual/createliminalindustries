@@ -2,9 +2,9 @@
 
 LootJS.modifiers((event) => {
     event
-        .addEntityLootModifier('minecraft:stray')
-        .matchDamageSource((source) => {
-            source.anyType('create.mechanical_saw', 'electrocution');
+        .addEntityModifier('minecraft:stray')
+        .matchDamageSource({
+            tags: [{ id: 'kubejs:drops_head', expected: true }],
         })
         .randomChance(0.05)
         .addLoot('tconstruct:stray_head');
@@ -12,9 +12,9 @@ LootJS.modifiers((event) => {
 
 LootJS.modifiers((event) => {
     event
-        .addEntityLootModifier('minecraft:blaze')
-        .matchDamageSource((source) => {
-            source.anyType('create.mechanical_saw', 'electrocution');
+        .addEntityModifier('minecraft:blaze')
+        .matchDamageSource({
+            tags: [{ id: 'kubejs:drops_head', expected: true }],
         })
         .randomChance(0.5)
         .addLoot('tconstruct:blaze_head');

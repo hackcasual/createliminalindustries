@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" Q ", "PBP", "SFS"],
+  "key": {
+    "Q": { "item": "minecraft:flint_and_steel" },
+    "P": { "item": "createdieselgenerators:engine_piston" },
+    "B": { "item": "tfmg:steel_casing" },
+    "S": { "item": "minecraft:polished_blackstone_slab" },
+    "F": { "item": "create:fluid_tank" }
+  },
+  "result": { "id": "createdieselgenerators:diesel_engine", "count": 1 }
+}

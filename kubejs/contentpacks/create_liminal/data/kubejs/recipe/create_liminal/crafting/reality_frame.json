@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["III", "MSM", "III"],
+  "key": {
+    "I": { "tag": "c:ingots/reality_alloy" },
+    "M": { "item": "tfmg:machine_input" },
+    "S": { "item": "tfmg:surface_scanner" }
+  },
+  "result": { "id": "kubejs:reality_frame", "count": 16 }
+}

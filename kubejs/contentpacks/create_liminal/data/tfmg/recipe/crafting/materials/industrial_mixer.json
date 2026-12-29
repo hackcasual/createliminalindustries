@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["S", "H", "C"],
+  "key": {
+    "S": { "item": "create:shaft" },
+    "H": { "item": "tfmg:heavy_machinery_casing" },
+    "C": { "item": "tfmg:large_steel_cogwheel" }
+  },
+  "result": { "id": "tfmg:industrial_mixer", "count": 1 }
+}

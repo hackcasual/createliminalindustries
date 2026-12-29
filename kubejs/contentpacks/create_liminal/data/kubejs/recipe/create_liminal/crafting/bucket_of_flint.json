@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CFC", "CFC", "CCC"],
+  "key": {
+    "C": { "item": "minecraft:clay_ball" },
+    "F": { "item": "supplementaries:flint_block" }
+  },
+  "result": { "id": "kubejs:heated_concrete", "count": 1 }
+}

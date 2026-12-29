@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ITI", "CMC", "IBI"],
+  "key": {
+    "I": { "tag": "c:ingots/reality_alloy" },
+    "T": { "item": "powergrid:punch_card_reader" },
+    "C": { "item": "tfmg:circuit_board" },
+    "M": { "item": "powergrid:crt" },
+    "B": { "item": "powergrid:contactor" }
+  },
+  "result": { "id": "kubejs:reality_controller", "count": 1 }
+}

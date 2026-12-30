@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" C ", "ILI", "EPE"],
+  "key": {
+    "E": {
+      "item": "immersiveengineering:component_electronic"
+    },
+    "P": {
+      "item": "powergrid:copper_coil"
+    },
+    "C": {
+      "item": "create_bic_bit:andesite_basket"
+    },
+    "L": {
+      "item": "immersiveengineering:light_engineering"
+    },
+    "I": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "result": {
+    "id": "kubejs:sculk_scrubber",
+    "count": 1
+  }
+}

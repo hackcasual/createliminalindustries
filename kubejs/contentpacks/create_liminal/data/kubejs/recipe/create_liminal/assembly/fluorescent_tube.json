@@ -1,0 +1,79 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "kubejs:glass_tube"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "kubejs:fluorescent_tube"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "kubejs:incomplete_fluorescent_tube"
+        },
+        {
+          "item": "minecraft:iron_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "kubejs:incomplete_fluorescent_tube"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "kubejs:incomplete_fluorescent_tube"
+        },
+        {
+          "tag": "c:wires/copper"
+        }
+      ],
+      "results": [
+        {
+          "id": "kubejs:incomplete_fluorescent_tube"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "kubejs:incomplete_fluorescent_tube"
+        },
+        { "type": "neoforge:single", "fluid": "tfmg:neon", "amount": 10 }
+      ],
+      "results": [
+        {
+          "id": "kubejs:incomplete_fluorescent_tube"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "kubejs:incomplete_fluorescent_tube"
+        },
+        {
+          "item": "minecraft:iron_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "kubejs:incomplete_fluorescent_tube"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "kubejs:incomplete_fluorescent_tube"
+  }
+}

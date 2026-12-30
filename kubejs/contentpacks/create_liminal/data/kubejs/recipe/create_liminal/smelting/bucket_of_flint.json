@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": { "item": "kubejs:heated_concrete" },
+  "result": {
+    "id": "ceramicbucket:ceramic_bucket",
+    "count": 1,
+    "components": {
+      "bucketlib:fluid": { "id": "minecraft:lava", "amount": 1000 }
+    }
+  },
+  "experience": 0,
+  "cookingtime": 200
+}

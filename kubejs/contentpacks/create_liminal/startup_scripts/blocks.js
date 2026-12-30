@@ -1,6 +1,5 @@
-// Placeholder blocks to get the 1.21.1 port working, but these will go into createliminal
-
 StartupEvents.registry('block', (event) => {
+    // Thermal was used for the machine frame
     event
         .create('machine_core', 'cardinal')
         .displayName('Machine Core')

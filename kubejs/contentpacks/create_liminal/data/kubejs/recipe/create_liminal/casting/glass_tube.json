@@ -1,0 +1,7 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": { "tag": "tconstruct:casts/multi_use/rod" },
+  "fluid": { "fluid": "tconstruct:molten_glass", "amount": 100 },
+  "result": "kubejs:glass_tube",
+  "cooling_time": 60
+}
